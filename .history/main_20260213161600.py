@@ -1,0 +1,4 @@
+def printnumber(n):
+    iteration =0
+    print("The number entered by user is: ", n)
+    iteration
